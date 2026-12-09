@@ -44,7 +44,8 @@ without one. If auto-detection can't apply to your setup, the app asks for a tok
 screen — see [Configuration](#configuration) for the details.
 
 > **macOS:** builds are ad-hoc signed (not notarized), so Gatekeeper blocks the first launch.
-> Open it once via **right-click → Open**, or clear the quarantine flag:
+> Allow it once in **System Settings → Privacy & Security → Open Anyway** (the old right-click →
+> Open shortcut no longer works on macOS 15 and later), or clear the quarantine flag:
 >
 > ```bash
 > xattr -dr com.apple.quarantine /Applications/liveclaw.app
